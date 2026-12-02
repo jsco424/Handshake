@@ -63,6 +63,13 @@ td.bar{width:20%;padding-left:14px}
 .brow .v{text-align:right;color:var(--ink);font-weight:500}
 .ppl{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px 6px}
 .ppl svg{width:100%;height:auto;display:block}
+.reachnote{margin-top:-2px;border:1px solid var(--line);border-radius:12px;padding:16px clamp(16px,2.4vw,28px);display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:20px;align-items:center}
+.reachnote .hd{grid-column:1/-1;font-size:13px;color:var(--mute);margin-bottom:-6px}
+.rn{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.rn div{font-size:13px;color:#C9D7D5}.rn b{display:block;font-size:20px;font-weight:500;color:var(--ink);line-height:1.2}
+.rn i{display:block;height:4px;border-radius:2px;background:rgba(255,255,255,.1);margin-top:6px;overflow:hidden}.rn i span{display:block;height:100%;background:var(--mute)}
+.rn .pv b{color:var(--lime)}.rn .pv i span{background:var(--lime)}
+.rntot{border-left:1px solid var(--line);padding-left:20px;font-size:13px;color:var(--mute)}.rntot b{display:block;font-size:26px;font-weight:500;color:var(--ink);line-height:1.1}
 .peer{display:grid;gap:12px;position:relative}
 .prow{display:grid;grid-template-columns:7em minmax(0,1fr);gap:14px;align-items:center;position:relative}
 .prow .nm{font-size:15px;text-align:right}
@@ -88,7 +95,7 @@ td.bar{width:20%;padding-left:14px}
 .notes h3{font-size:17px}
 .meth{grid-column:1/-1;color:var(--mute);font-size:14px}
 @media(max-width:900px){.grid2,.co,.tk{grid-template-columns:minmax(0,1fr)}.tk .hs{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.18);padding-top:16px}.notes{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.stats{grid-template-columns:minmax(0,1fr)}.stat+.stat{border-left:0;padding-left:0;border-top:1px solid var(--line)}.fs{grid-template-columns:minmax(0,1fr);gap:8px}.fshape b{font-size:32px}.prow{grid-template-columns:5.6em minmax(0,1fr)}.cellbar i{display:none}td.bar{width:auto;padding-left:6px}table{font-size:13px}th,td{padding:8px 6px}.brow{grid-template-columns:5.5em minmax(0,1fr) 3em}}
+@media(max-width:600px){.reachnote{grid-template-columns:minmax(0,1fr)}.rn{grid-template-columns:repeat(3,minmax(0,1fr))}.rntot{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:12px}.stats{grid-template-columns:minmax(0,1fr)}.stat+.stat{border-left:0;padding-left:0;border-top:1px solid var(--line)}.fs{grid-template-columns:minmax(0,1fr);gap:8px}.fshape b{font-size:32px}.prow{grid-template-columns:5.6em minmax(0,1fr)}.cellbar i{display:none}td.bar{width:auto;padding-left:6px}table{font-size:13px}th,td{padding:8px 6px}.brow{grid-template-columns:5.5em minmax(0,1fr) 3em}}
 </style>
 </head>
 <body>
@@ -145,6 +152,11 @@ td.bar{width:20%;padding-left:14px}
       <div><h3>Pine Valley success only reached 37% of audience</h3><p>It has the highest hire rate in the set, yet Deacon reaches only 240 of its 650 target students. It's a small candidate pool, but worth scaling.</p></div>
       <div class="ppl" id="ppl" role="img" aria-label="50 people, about 37 percent highlighted as reached"></div>
     </div>
+    <div class="reachnote">
+      <div class="hd">Reach of the top 5 schools by hire rate</div>
+      <div class="rn"><div class="pv">Pine Valley<b>37%</b><i><span style="width:37%"></span></i></div><div class="">Greenfield<b>88%</b><i><span style="width:88%"></span></i></div><div class="">Metro<b>89%</b><i><span style="width:89%"></span></i></div><div class="">Lakeshore<b>89%</b><i><span style="width:89%"></span></i></div><div class="">Easthaven<b>26%</b><i><span style="width:26%"></span></i></div></div>
+      <div class="rntot"><b>1,860</b>target students not yet reached across these five</div>
+    </div>
   </div>
 
   <div class="sec grid2">
@@ -160,7 +172,7 @@ td.bar{width:20%;padding-left:14px}
     <h2>Key Takeaways and Next Steps</h2>
     <div class="take">
       <div class="tk"><div><h3>Scale success. Nurture opportunity</h3><p>Views continue to build success of top funnel metrics, but frequency drives down funnel conversions. <em>Aim to drive multiple exposures per candidate to drive interest and increase applies.</em></p></div>
-        <div class="hs"><h3><span>Handshake</span> Strategy</h3><p>Start with campaigns for the successful schools to continue momentum and smaller incremental tests for the schools presenting more of an opportunity to grow. We can provide a comprehensive plan that outlines brand campaign, event engagement strategy, and targeted sourcing suggestions for the next hiring cycle.</p></div></div>
+        <div class="hs"><h3><span>Handshake</span> Strategy</h3><p>Start with paid campaign for the successful schools to continue momentum and smaller incremental tests for the schools presenting more of an opportunity to grow. We can provide a comprehensive plan that outlines forecasted performance for the next hiring cycle.</p></div></div>
       <div class="tk"><div><h3>Build on Down Funnel Momentum</h3><p>Metro, Greenfield, Lakeshore and Pine Valley have above average hire rates and make up around 73% of all hires last year. <em>Continue building on that success by scaling campaigns to reach more of the total population.</em> Lakeshore is also a battleground with both tech and bank peers having a significant branding budget.</p></div>
         <div class="hs"><h3><span>Handshake</span> Strategy</h3><p>Pine Valley and Greenfield have smaller markets, so let's scale those AND find look alike schools that will perform similarly.</p></div></div>
       <div class="tk"><div><h3>Target Skills for a more direct approach</h3><p>It's important to dive into the skill granularity. You may see that certain majors and interests garner a stronger candidate pool leading to more hires. <em>For schools that have the scale but aren't getting the performance you want, let's look into actual skills and interests.</em></p></div>
@@ -173,7 +185,7 @@ td.bar{width:20%;padding-left:14px}
       <li>Applicants and hires come from the same cycle, and each hire is credited to one school.</li>
     </ul></div>
     <div><h3>What would sharpen this next time</h3><ul>
-      <li>What happens after hire: overall retention, promotions etc....</li>
+      <li>Quality after hire: intern return offers, performance ratings, 12 and 24 month retention.</li>
       <li>Two or more years of history, to test whether small school hire rates hold.</li>
     </ul></div>
     <div class="meth"><h3 style="color:var(--ink)">Methodology and AI use</h3>Every figure comes from the ten rows of the dataset. I built the story I wanted to tell in PowerPoint and used Claude to build this HTML. Claude took some creative liberties in updating the visuals, but the story and logic calls are mine. I'm happy to provide my original PPT as well if requested.</div>
